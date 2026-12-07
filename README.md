@@ -9,7 +9,7 @@ Units: SI
 
 0. Foundations: ball drop with drag, mass-spring-damper [complete]
 1. Quarter-car ride model                               [complete]
-2. Fixed-mu skidpad                                     []
+2. Fixed-mu skidpad                                     [complete]
 3. Straight-line acceleration + braking                 []
 4. Weight transfer                                      []
 5. Tire model                                           []
@@ -26,3 +26,6 @@ Units: SI
 ## Stage 1 files
 - params.m: a script holding the parameters to be used for the whole project
 - QuarterCarModel.m: a script that lets you simulate a quarter car model and graphs the results
+
+#stage 2 files
+- fixedSkidpad.m: a script that graphs different values of laptime for different friction coefficients or drag coefficient x area. only single point
